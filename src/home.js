@@ -5,9 +5,9 @@
     general: { label: 'All sports', account: 'general', example: 'volleyball', film: 'tennis', scene: 'Tennis practice', week: 'Your next game belongs in the conversation, not outside the plan.' },
     tennis: { label: 'Tennis', account: 'tennis', example: 'tennis', film: 'tennis', scene: 'Tennis practice', week: 'Court time and strength training belong in the same week. Confirm the days you play, then choose your training around them.' },
     basketball: { label: 'Basketball', account: 'basketball', example: 'basketball', film: 'basketball', scene: 'Basketball practice', week: 'The court is part of your training week. Confirm your game and gym days so the plan has the context you do.' },
-    volleyball: { label: 'Volleyball', account: 'volleyball', example: 'volleyball', film: 'gym', scene: 'Off-court strength training', week: 'Court sessions, strength work and recovery belong in one conversation. Start with the week you can commit to.' },
+    volleyball: { label: 'Volleyball', account: 'volleyball', example: 'volleyball', film: null, scene: 'Volleyball · At the net', alt: 'A volleyball attacker rises to spike against a double block', week: 'Playing Saturday? Put the match in Athlete Week so your strength sessions can account for the jumps and landings ahead.' },
     soccer: { label: 'Soccer', account: 'soccer', example: 'soccer', film: 'soccer', scene: 'Soccer practice', week: 'Pitch time matters. Confirm your sport and gym days before choosing how to fit your strength training around them.' },
-    pickleball: { label: 'Pickleball', account: 'pickleball', example: 'pickleball', film: 'gym', scene: 'Off-court strength training', week: 'Make room for court time and the work around it. Confirm the days you play, lift and recover.' },
+    pickleball: { label: 'Pickleball', account: 'pickleball', example: 'pickleball', film: null, scene: 'Pickleball · On the move', alt: 'A pickleball player reaches for a low return with her paddle', week: 'Doubles twice this week? Add those court days so your training can account for quick stops and changes of direction.' },
   };
   const features = {
     workout: { label: 'Workout', title: 'Make the session your own.', copy: 'Build workouts around your sport, available equipment, recent training and feedback. Review your targets before you begin, then adjust your sets as you train.', detail: 'Log the work you actually do. Your completed reps and weights give future training a starting point.' },
@@ -52,7 +52,9 @@
     document.querySelector('[data-feature-copy]').textContent = selectedFeature.copy;
     document.querySelector('[data-feature-detail]').textContent = selectedFeature.detail;
     document.querySelector('#product-panel').setAttribute('aria-labelledby', `tab-${feature}`);
-    image(document.querySelector('[data-film-poster]'), `/assets/beyond-court/${selected.film}-poster.jpg`, selected.scene);
+    image(document.querySelector('[data-film-poster]'), `/assets/beyond-court/${selected.film ?? sport}-poster.jpg`, selected.alt ?? selected.scene);
+    filmButton.hidden = !selected.film;
+    video.hidden = !selected.film;
     document.querySelector('[data-scene]').textContent = selected.scene;
     if (currentFilm !== selected.film) {
       stopFilm();video.removeAttribute('src');video.load();shot.classList.remove('playing');currentFilm = selected.film;
@@ -84,10 +86,12 @@
   });
   document.querySelectorAll('[data-open-feature]').forEach(link => link.addEventListener('click', () => selectFeature(link.dataset.openFeature)));
   filmButton.addEventListener('click', async () => {
+    if (!currentFilm) return;
+    const requested = currentFilm;
     if (!video.paused) { stopFilm();return; }
     if (!video.getAttribute('src')) video.src = `/assets/beyond-court/${currentFilm}.mp4`;
-    try { await video.play();shot.classList.add('playing');filmButton.querySelector('span').textContent = 'Pause practice film';filmButton.setAttribute('aria-pressed', 'true'); }
-    catch { shot.classList.remove('playing');filmButton.querySelector('span').textContent = 'Retry practice film';filmButton.setAttribute('aria-pressed', 'false'); }
+    try { await video.play();if (requested !== currentFilm || video.paused) return;shot.classList.add('playing');filmButton.querySelector('span').textContent = 'Pause practice film';filmButton.setAttribute('aria-pressed', 'true'); }
+    catch { if (requested !== currentFilm) return;shot.classList.remove('playing');filmButton.querySelector('span').textContent = 'Retry practice film';filmButton.setAttribute('aria-pressed', 'false'); }
   });
   video.addEventListener('error', () => { shot.classList.remove('playing');filmButton.querySelector('span').textContent = 'Retry practice film'; });
   document.addEventListener('visibilitychange', () => { if (document.hidden) stopFilm(); });

@@ -172,3 +172,7 @@ The three onboarding numbers communicate genuine sequence rather than ornamental
 - **Don't** convert stock gym footage into an implied depiction of a sport it does not show.
 - **Don't** add autoplay, scroll hijacking, delayed entry reveals or motion-dependent content.
 - **Don't** extend this homepage's composition into unrelated surfaces without reviewing their authority.
+
+## Sport imagery correction
+
+Volleyball and pickleball now use distinct action photography by daniil kazorin and Jon Matthews. Each source and license is recorded alongside its photograph. The generic weightlifting inset has been removed. Switching to either still removes any prior video, hides playback and changes the example, description and all six install links together. The original selector and redirect contracts remain in effect.
