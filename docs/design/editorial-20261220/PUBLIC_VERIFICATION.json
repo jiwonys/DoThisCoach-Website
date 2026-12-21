@@ -1,0 +1,71 @@
+{
+  "sourceCommit": "c7065793d9b82931977ea95a9d01ae1861a77228",
+  "workflowRun": 50730300252,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "sha256": "6d1748ae8ed62a1c82dd10878f90709ad557a8afbd46b738c8944f62fbee7893",
+      "matchesProductionArtifact": true
+    },
+    {
+      "path": "/home.css",
+      "status": 200,
+      "sha256": "13baaf879385816e5c7b8fdc5a9dc32955b04db1f1aa90b2bf85fcfa4c03c796",
+      "matchesProductionArtifact": true
+    },
+    {
+      "path": "/home.js",
+      "status": 200,
+      "sha256": "60d0a25c9e93c457f3e7dff4930a890e33bfc9a391a552054e4a9d1521cfd185",
+      "matchesProductionArtifact": true
+    },
+    {
+      "path": "/app/index.html",
+      "status": 200,
+      "sha256": "99187e77c677e64dbbc3f61105c58eefa38e6526f35b9273bd893b960d97281e",
+      "matchesProductionArtifact": true
+    },
+    {
+      "path": "/app/soccer/index.html",
+      "status": 200,
+      "sha256": "92c14306f2a1afacb7ec1f84a177e0ce8fe0838dc5b13cf2c5515d1a9d6052a5",
+      "matchesProductionArtifact": true
+    },
+    {
+      "path": "/app/basketball/index.html",
+      "status": 200,
+      "sha256": "e84e416945684c79b5a259b20e453ec40ca80afab82c3f038ba6dd38d902bc96",
+      "matchesProductionArtifact": true
+    },
+    {
+      "path": "/app/pickleball/index.html",
+      "status": 200,
+      "sha256": "a5695cf474b06826dc495d5b56ff863b2265fa760ee7b8c69d24cc18ff064578",
+      "matchesProductionArtifact": true
+    },
+    {
+      "path": "/app/tennis/index.html",
+      "status": 200,
+      "sha256": "3d3c46b1a1767f5bb80790c75f34705d2e8da5f3ca3c7c090e5f6b6001de3dc4",
+      "matchesProductionArtifact": true
+    },
+    {
+      "path": "/app/volleyball/index.html",
+      "status": 200,
+      "sha256": "823c35674b94210c701506b1dc4d3807382af34f6b906ec9a3dd0a6a84996fbc",
+      "matchesProductionArtifact": true
+    }
+  ],
+  "verifiedAtUtc": "2026-12-21T04:48:01.787277+00:00",
+  "publicURL": "https://dothiscoach.com/",
+  "workflowURL": "https://github.com/jiwonys/DoThisCoach-Website/actions/runs/50730300252",
+  "workflowConclusion": "success",
+  "renderedMobile": {
+    "title": "DoThis \u2014 Between games. Bring more to your next game.",
+    "selectedSport": "tennis",
+    "ctaTarget": "/app/tennis/",
+    "horizontalOverflow": false,
+    "capture": "PUBLIC_MOBILE.png"
+  }
+}

@@ -1,0 +1,18 @@
+### Result
+{"url":"https://dothiscoach.com/?sport=tennis","title":"DoThis — Between games. Bring more to your next game.","hero":"BETWEEN\n\nGAMES.","target":"/app/tennis/","overflow":false}
+### Ran Playwright code
+```js
+await (async page => {
+ await page.setViewportSize({width:390,height:844});
+ await page.goto('https://dothiscoach.com/',{waitUntil:'networkidle',timeout:45000});
+ await page.evaluate(()=>document.fonts.ready);
+ await page.getByRole('heading',{level:1,name:'BETWEEN GAMES.'}).waitFor();
+ await page.screenshot({path:'/Users/jiwonkim/Desktop/DoThis/dothis-website-editorial-20261220/docs/design/editorial-20261220/PUBLIC_MOBILE.png'});
+ await page.locator('[data-sport="tennis"]').click();
+ return {url:page.url(),title:await page.title(),hero:await page.getByRole('heading',{level:1}).innerText(),target:await page.locator('.hero [data-download]').getAttribute('href'),overflow:await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)};
+}
+)(page);
+```
+### Page
+- Page URL: https://dothiscoach.com/?sport=tennis
+- Page Title: DoThis — Between games. Bring more to your next game.
