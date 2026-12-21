@@ -1,0 +1,23 @@
+### Result
+[{"javascript":true,"sport":"general","ppid":"654f8be5-8f71-488b-88f5-9a1dd46b487b","appId":"6771322181"},{"javascript":true,"sport":"soccer","ppid":"18dd4e91-caeb-4a72-b729-1b0ee698831d","appId":"6771322181"},{"javascript":true,"sport":"basketball","ppid":"cdf59172-8f34-4ab9-9fa3-ef33a5fc403f","appId":"6771322181"},{"javascript":true,"sport":"pickleball","ppid":"241f0bc6-b245-475f-a6b9-3fcf3fd96fcf","appId":"6771322181"},{"javascript":true,"sport":"tennis","ppid":"4c8635a3-522a-41ba-a3d0-214bca0320c5","appId":"6771322181"},{"javascript":true,"sport":"volleyball","ppid":"bf00e022-ab60-403e-bc06-a2d3dbdde491","appId":"6771322181"},{"javascript":false,"sport":"general","ppid":"654f8be5-8f71-488b-88f5-9a1dd46b487b","appId":"6771322181"},{"javascript":false,"sport":"soccer","ppid":"18dd4e91-caeb-4a72-b729-1b0ee698831d","appId":"6771322181"},{"javascript":false,"sport":"basketball","ppid":"cdf59172-8f34-4ab9-9fa3-ef33a5fc403f","appId":"6771322181"},{"javascript":false,"sport":"pickleball","ppid":"241f0bc6-b245-475f-a6b9-3fcf3fd96fcf","appId":"6771322181"},{"javascript":false,"sport":"tennis","ppid":"4c8635a3-522a-41ba-a3d0-214bca0320c5","appId":"6771322181"},{"javascript":false,"sport":"volleyball","ppid":"bf00e022-ab60-403e-bc06-a2d3dbdde491","appId":"6771322181"}]
+### Ran Playwright code
+```js
+await (async page => {
+ const expected={general:'654f8be5-8f71-488b-88f5-9a1dd46b487b',soccer:'18dd4e91-caeb-4a72-b729-1b0ee698831d',basketball:'cdf59172-8f34-4ab9-9fa3-ef33a5fc403f',pickleball:'241f0bc6-b245-475f-a6b9-3fcf3fd96fcf',tennis:'4c8635a3-522a-41ba-a3d0-214bca0320c5',volleyball:'bf00e022-ab60-403e-bc06-a2d3dbdde491'};
+ const results=[];
+ for(const js of [true,false]){
+  const c=await page.context().browser().newContext({javaScriptEnabled:js});
+  await c.route('https://apps.apple.com/**',r=>r.fulfill({status:200,contentType:'text/html',body:'<title>Recorded App Store target</title><p>Destination interception for local QA only.</p>'}));
+  const p=await c.newPage();
+  for(const [sport,ppid] of Object.entries(expected)){
+   await p.goto('http://127.0.0.1:52670/app/'+(sport==='general'?'':sport+'/'),{waitUntil:'domcontentloaded'});
+   await p.waitForURL(u=>u.hostname==='apps.apple.com');const u=await p.evaluate(()=>({ppid:new URL(location.href).searchParams.get('ppid'),pathname:location.pathname}));
+   if(u.ppid!==ppid||!u.pathname.endsWith('/id6771322181'))throw Error('Wrong actual redirect '+sport);
+   results.push({javascript:js,sport,ppid,appId:'6771322181'});
+  }
+  await c.close();
+ }
+ return results;
+}
+)(page);
+```

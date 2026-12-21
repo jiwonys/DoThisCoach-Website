@@ -1,0 +1,8 @@
+{
+  "scope": "Active production homepage raster files only; unused old campaign directories deliberately excluded.",
+  "rasters": 33,
+  "exitCode": 0,
+  "stdout": "SCAN: 33 rasters, 0 missing",
+  "rasterBytesPreserved": true,
+  "detector": "Not rerun; parent-provided /tmp/dothis-website-detector-dec20.json retains degraded-parser limitation."
+}

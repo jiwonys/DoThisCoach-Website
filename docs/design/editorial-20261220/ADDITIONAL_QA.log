@@ -1,0 +1,25 @@
+### Result
+{"overflow":[{"tag":"DIV","class":"film-insert","x":632.59375,"right":770}],"axe":{"violations":[],"passes":44,"incomplete":["color-contrast"]},"play":"Pause practice film","pause":true,"zoomEquivalent":{"documentWidth":313,"width":195}}
+### Ran Playwright code
+```js
+await (async page => {
+ await page.setViewportSize({width:768,height:1024});
+ await page.goto('http://127.0.0.1:52670/',{waitUntil:'networkidle'});
+ const overflow=await page.evaluate(()=>[...document.querySelectorAll('body *')].map(e=>({tag:e.tagName,class:e.className,x:e.getBoundingClientRect().x,right:e.getBoundingClientRect().right})).filter(e=>e.right>innerWidth+.5||e.x<-.5).slice(0,18));
+ await page.addScriptTag({path:'/Users/jiwonkim/Desktop/DoThis/dothis-website-editorial-20261220/node_modules/axe-core/axe.min.js'});
+ const axe=await page.evaluate(async()=>{const r=await axe.run();return {violations:r.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)})),passes:r.passes.length,incomplete:r.incomplete.map(v=>v.id)};});
+ const results={overflow,axe};
+ await page.locator('[data-film-button]').click();
+ await page.waitForFunction(()=>{const v=document.querySelector('video');return v&&!v.paused&&v.readyState>=2});
+ results.play=await page.locator('[data-film-button]').innerText();
+ await page.locator('[data-film-button]').click();
+ results.pause=await page.locator('video').evaluate(v=>v.paused);
+ await page.setViewportSize({width:195,height:422});
+ results.zoomEquivalent={documentWidth:await page.evaluate(()=>document.documentElement.scrollWidth),width:195};
+ return results;
+}
+)(page);
+```
+### Page
+- Page URL: http://127.0.0.1:52670/
+- Page Title: DoThis — Between games. Bring more to your next game.

@@ -1,87 +1,280 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-09-19T02:06:33.7530302Z",
+  "generatedAt": "2026-12-20T00:00:00Z",
   "title": "Design System: DoThis",
   "extensions": {
-    "breakpoints": [
-      {
-        "name": "mobile-max",
-        "value": "600px"
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Deep Practice Ink",
+        "tonalRamp": [
+          "oklch(15% 0.02 155)",
+          "oklch(26% 0.02 155)",
+          "oklch(38% 0.02 155)",
+          "oklch(49% 0.02 155)",
+          "oklch(61% 0.02 155)",
+          "oklch(72% 0.02 155)",
+          "oklch(84% 0.02 155)",
+          "oklch(95% 0.02 155)"
+        ]
       },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Cool White",
+        "tonalRamp": [
+          "oklch(15% 0.01 140)",
+          "oklch(26% 0.01 140)",
+          "oklch(38% 0.01 140)",
+          "oklch(49% 0.01 140)",
+          "oklch(61% 0.01 140)",
+          "oklch(72% 0.01 140)",
+          "oklch(84% 0.01 140)",
+          "oklch(95% 0.01 140)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Sage Reading Gray",
+        "tonalRamp": [
+          "oklch(15% 0.025 155)",
+          "oklch(26% 0.025 155)",
+          "oklch(38% 0.025 155)",
+          "oklch(49% 0.025 155)",
+          "oklch(61% 0.025 155)",
+          "oklch(72% 0.025 155)",
+          "oklch(84% 0.025 155)",
+          "oklch(95% 0.025 155)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Court Rule",
+        "tonalRamp": [
+          "oklch(15% 0.035 155)",
+          "oklch(26% 0.035 155)",
+          "oklch(38% 0.035 155)",
+          "oklch(49% 0.035 155)",
+          "oklch(61% 0.035 155)",
+          "oklch(72% 0.035 155)",
+          "oklch(84% 0.035 155)",
+          "oklch(95% 0.035 155)"
+        ]
+      },
+      "green": {
+        "role": "primary",
+        "displayName": "Training Emerald",
+        "tonalRamp": [
+          "oklch(15% 0.15 165)",
+          "oklch(26% 0.15 165)",
+          "oklch(38% 0.15 165)",
+          "oklch(49% 0.15 165)",
+          "oklch(61% 0.15 165)",
+          "oklch(72% 0.15 165)",
+          "oklch(84% 0.15 165)",
+          "oklch(95% 0.15 165)"
+        ]
+      },
+      "on-green": {
+        "role": "neutral",
+        "displayName": "Deep Action Ink",
+        "tonalRamp": [
+          "oklch(15% 0.04 160)",
+          "oklch(26% 0.04 160)",
+          "oklch(38% 0.04 160)",
+          "oklch(49% 0.04 160)",
+          "oklch(61% 0.04 160)",
+          "oklch(72% 0.04 160)",
+          "oklch(84% 0.04 160)",
+          "oklch(95% 0.04 160)"
+        ]
+      },
+      "chalk": {
+        "role": "neutral",
+        "displayName": "Cool Chalk",
+        "tonalRamp": [
+          "oklch(15% 0.015 130)",
+          "oklch(26% 0.015 130)",
+          "oklch(38% 0.015 130)",
+          "oklch(49% 0.015 130)",
+          "oklch(61% 0.015 130)",
+          "oklch(72% 0.015 130)",
+          "oklch(84% 0.015 130)",
+          "oklch(95% 0.015 130)"
+        ]
+      },
+      "chalk-ink": {
+        "role": "neutral",
+        "displayName": "Chalk Reading Ink",
+        "tonalRamp": [
+          "oklch(15% 0.035 155)",
+          "oklch(26% 0.035 155)",
+          "oklch(38% 0.035 155)",
+          "oklch(49% 0.035 155)",
+          "oklch(61% 0.035 155)",
+          "oklch(72% 0.035 155)",
+          "oklch(84% 0.035 155)",
+          "oklch(95% 0.035 155)"
+        ]
+      },
+      "chalk-muted": {
+        "role": "neutral",
+        "displayName": "Chalk Sage",
+        "tonalRamp": [
+          "oklch(15% 0.035 145)",
+          "oklch(26% 0.035 145)",
+          "oklch(38% 0.035 145)",
+          "oklch(49% 0.035 145)",
+          "oklch(61% 0.035 145)",
+          "oklch(72% 0.035 145)",
+          "oklch(84% 0.035 145)",
+          "oklch(95% 0.035 145)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Athletic Display",
+        "purpose": "Opening statement; mobile has an explicit size override."
+      },
+      "headline": {
+        "displayName": "Editorial Headline",
+        "purpose": "Chapter hierarchy with local section overrides."
+      },
+      "body": {
+        "displayName": "Reading Voice",
+        "purpose": "Explanations, evidence captions and transactional terms."
+      }
+    },
+    "shadows": [
       {
-        "name": "compact-max",
-        "value": "850px"
+        "name": "training-print",
+        "value": "0 14px 30px #0004",
+        "purpose": "Soft separation beneath the overlapping photographic inset only."
       }
     ],
-    "shadows": [],
     "motion": [
       {
-        "purpose": "Immediate active feedback, disabled for prefers-reduced-motion: reduce.",
-        "value": "transform: translateY(1px)",
-        "name": "button-press"
+        "name": "action-hover",
+        "value": "background .2s, transform .2s",
+        "purpose": "Primary action feedback; disabled under reduced motion."
+      },
+      {
+        "name": "document-scroll",
+        "value": "smooth",
+        "purpose": "Native anchor scrolling; auto under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "middle",
+        "value": "1050px"
+      },
+      {
+        "name": "mobile",
+        "value": "720px"
       }
     ]
   },
   "components": [
     {
-      "refersTo": "button-primary",
-      "html": "<a class=\"ds-button\" href=\"/app/\">Start free on iPhone <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14m-6-6 6 6-6 6\"/></svg></a>",
+      "name": "Primary acquisition",
       "kind": "button",
-      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;gap:24px;min-height:56px;padding:14px 30px;border-radius:999px;background:var(--ink,#071b12);color:var(--text,#f5f8f6);font:650 16px/1.6 var(--font,\"Work Sans\",sans-serif);text-decoration:none}.ds-button:hover{background:#153d2a;color:var(--text,#f5f8f6)}.ds-button:focus-visible{outline:3px solid var(--ink,#071b12);outline-offset:5px}.ds-button:active{transform:translateY(1px)}.ds-button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}@media(prefers-reduced-motion:reduce){.ds-button:active{transform:none}}",
-      "name": "Opening action",
-      "description": "Dark pill action on the green opening."
+      "description": "Explicit iPhone acquisition anchor.",
+      "html": "<a class=\"ds-cta\" href=\"/app/\">Get DoThis for iPhone<svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a>",
+      "css": ".ds-cta{display:inline-flex;align-items:center;justify-content:space-between;gap:32px;min-height:58px;padding:14px 22px;border:1px solid transparent;border-radius:4px;background:var(--green,#10b981);color:var(--on-green,#072017);font:650 15px Work,sans-serif;text-decoration:none;transition:background .2s,transform .2s}.ds-cta:hover{background:#50d6ac;transform:translateY(-2px)}.ds-cta:focus-visible{outline:3px solid var(--green,#10b981);outline-offset:6px}@media(prefers-reduced-motion:reduce){.ds-cta{transition:none}.ds-cta:hover{transform:none}}",
+      "refersTo": "button-primary"
     },
     {
-      "refersTo": "button-green",
-      "html": "<a class=\"ds-green-button\" href=\"/app/\">Get DoThis for iPhone <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14m-6-6 6 6-6 6\"/></svg></a>",
+      "name": "Closing acquisition",
       "kind": "button",
-      "css": ".ds-green-button{display:inline-flex;align-items:center;justify-content:center;gap:24px;min-height:56px;padding:14px 30px;border-radius:999px;background:var(--green,#18cf91);color:var(--ink,#071b12);font:650 16px/1.6 var(--font,\"Work Sans\",sans-serif);text-decoration:none}.ds-green-button:hover{background:#49dfa7;color:var(--ink,#071b12)}.ds-green-button:focus-visible{outline:3px solid var(--green,#18cf91);outline-offset:5px}.ds-green-button:active{transform:translateY(1px)}.ds-green-button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}@media(prefers-reduced-motion:reduce){.ds-green-button:active{transform:none}}",
-      "name": "Pricing action",
-      "description": "Green pill action on the dark pricing surface."
+      "description": "Chalk action on the green closing field.",
+      "html": "<a class=\"ds-cta ds-closing\" href=\"/app/\">Get DoThis for iPhone<svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a>",
+      "css": ".ds-cta{display:inline-flex;align-items:center;justify-content:space-between;gap:32px;min-height:58px;padding:14px 22px;border:1px solid transparent;border-radius:4px;background:var(--green,#10b981);color:var(--on-green,#072017);font:650 15px Work,sans-serif;text-decoration:none;transition:background .2s,transform .2s}.ds-cta:hover{background:#50d6ac;transform:translateY(-2px)}.ds-cta:focus-visible{outline:3px solid var(--green,#10b981);outline-offset:6px}@media(prefers-reduced-motion:reduce){.ds-cta{transition:none}.ds-cta:hover{transform:none}}.ds-closing,.ds-closing:hover{background:var(--chalk,#edf1e8);color:var(--chalk-ink,#152b20)}",
+      "refersTo": "button-closing"
     },
     {
-      "html": "<details class=\"ds-faq\"><summary>Do I have to be a serious athlete?</summary><p>No. DoThis is for people who want their gym training to support the sport they enjoy. Share your experience, equipment, and goals to give your workouts context.</p></details>",
-      "description": "Native disclosure with a rule and CSS plus/minus indicator.",
-      "css": ".ds-faq{border-bottom:1px solid var(--line,#30443a);color:var(--text,#f5f8f6);font:400 16px/1.6 var(--font,\"Work Sans\",sans-serif)}.ds-faq summary{cursor:pointer;padding:16px 28px 16px 0;list-style:none;font-weight:500;position:relative}.ds-faq summary::-webkit-details-marker{display:none}.ds-faq summary:after,.ds-faq summary:before{content:\"\";position:absolute;right:2px;top:28px;width:12px;height:1.5px;background:var(--green,#18cf91)}.ds-faq summary:before{transform:rotate(90deg)}.ds-faq[open] summary:before{transform:none}.ds-faq summary:hover{color:var(--green,#18cf91)}.ds-faq summary:focus-visible{outline:3px solid var(--green,#18cf91);outline-offset:5px}.ds-faq p{font-size:14px;color:var(--muted,#b0beb6);margin:0;padding-bottom:20px;max-width:520px}",
+      "name": "Header acquisition",
+      "kind": "nav",
+      "description": "Quiet outlined acquisition anchor.",
+      "html": "<a class=\"ds-nav\" href=\"/app/\">Get the iPhone app<svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a>",
+      "css": ".ds-nav{display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:9px 15px;border:1px solid #718578;border-radius:3px;color:var(--ink,#f4f7f2);font:550 14px Work,sans-serif;text-decoration:none}.ds-nav:hover{text-decoration:underline}.ds-nav:focus-visible{outline:3px solid var(--green,#10b981);outline-offset:6px}",
+      "refersTo": "nav-download"
+    },
+    {
+      "name": "Plain editorial link",
+      "kind": "button",
+      "description": "Underlined contextual anchor.",
+      "html": "<a class=\"ds-link\" href=\"#week\">Start with your week<svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a>",
+      "css": ".ds-link{display:inline-flex;align-items:center;gap:14px;border-bottom:1px solid currentColor;padding-bottom:5px;color:inherit;font:550 14px Work,sans-serif;text-decoration:none}.ds-link:hover{color:var(--green,#10b981)}.ds-link:focus-visible{outline:3px solid var(--green,#10b981);outline-offset:6px}"
+    },
+    {
+      "name": "Sport selector",
+      "kind": "chip",
+      "description": "Native toggle-button group with a rule-selected state.",
+      "html": "<div class=\"ds-sports\" role=\"group\" aria-label=\"Choose your sport\"><button aria-pressed=\"true\">All sports</button><button aria-pressed=\"false\">Tennis</button></div>",
+      "css": ".ds-sports{display:flex;flex-wrap:wrap}.ds-sports button{min-height:44px;padding:10px 14px;background:transparent;color:var(--muted,#b6c5bb);border:0;border-bottom:2px solid transparent;font:550 13px Work,sans-serif;cursor:pointer}.ds-sports button[aria-pressed=true]{color:var(--ink,#f4f7f2);border-color:var(--green,#10b981)}.ds-sports button:hover{color:var(--ink,#f4f7f2)}.ds-sports button:focus-visible{outline:3px solid var(--green,#10b981);outline-offset:6px}"
+    },
+    {
+      "name": "Feature tab",
       "kind": "custom",
-      "name": "FAQ disclosure"
+      "description": "Selected state of the tab primitive; live page provides roving focus and query state.",
+      "html": "<button class=\"ds-tab\" type=\"button\" role=\"tab\" aria-selected=\"true\">Workout</button>",
+      "css": ".ds-tab{min-height:58px;padding:17px 0;background:transparent;color:var(--muted,#b6c5bb);border:0;border-bottom:2px solid transparent;font:550 14px Work,sans-serif;cursor:pointer}.ds-tab[aria-selected=true]{color:var(--ink,#f4f7f2);border-bottom-color:var(--green,#10b981)}.ds-tab:hover{color:var(--ink,#f4f7f2)}.ds-tab:focus-visible{outline:3px solid var(--green,#10b981);outline-offset:6px}"
+    },
+    {
+      "name": "Film control",
+      "kind": "button",
+      "description": "Manual poster-to-film action; live page supplies media state.",
+      "html": "<button class=\"ds-film\" type=\"button\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" aria-hidden=\"true\"><path d=\"m7 4 8 6-8 6Z\"/></svg>Play practice film</button>",
+      "css": ".ds-film{display:inline-flex;align-items:center;gap:10px;background:var(--bg,#0a100d);color:var(--ink,#f4f7f2);border:1px solid #8b9d91;border-radius:2px;min-height:42px;padding:8px 13px;font:400 12px Work,sans-serif;cursor:pointer}.ds-film:hover{border-color:var(--ink,#f4f7f2)}.ds-film:focus-visible{outline:3px solid var(--green,#10b981);outline-offset:6px}",
+      "refersTo": "film-control"
+    },
+    {
+      "name": "Native FAQ",
+      "kind": "custom",
+      "description": "Normal-flow disclosure with a rotating SVG mark.",
+      "html": "<details class=\"ds-faq\"><summary>Where can I use DoThis?<svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><path d=\"M4 12h16M12 4v16\"/></svg></summary><p>DoThis is available for iPhone on the Apple App Store.</p></details>",
+      "css": ".ds-faq{border-bottom:1px solid var(--rule,#304238);padding:20px 0;color:var(--ink,#f4f7f2);font-family:Work,sans-serif}.ds-faq summary{cursor:pointer;font-size:17px;font-weight:550;list-style:none;display:flex;gap:20px;justify-content:space-between}.ds-faq summary::-webkit-details-marker{display:none}.ds-faq[open] svg{transform:rotate(45deg)}.ds-faq p{color:var(--muted,#b6c5bb);font-size:15px;line-height:1.85;margin:18px 35px 0 0}.ds-faq summary:hover{cursor:pointer}.ds-faq summary:focus-visible{outline:3px solid var(--green,#10b981);outline-offset:6px}"
     }
   ],
   "narrative": {
-    "northStar": "Reference-led black and green",
-    "dos": [
-      "Do preserve the logo, genuine app screens, meaningful captions, and full-size links.",
-      "Do keep the Preview disclosure adjacent to the opening action.",
-      "Do retain visible focus, native disclosures, and responsive reading order.",
-      "Do keep product and purchase claims consistent with PRODUCT.md."
-    ],
+    "northStar": "The Training-Film Contact Sheet",
+    "overview": "The Training-Film Contact Sheet brings the work between games into view through documentary practice imagery, compressed athletic lettering and calm, readable product evidence. Deep ink, cool chalk and emerald establish a confident editorial rhythm without inventing a performance story for the athlete.\n\nThis is the implemented December 20, 2026 homepage world, extracted from `index.html`, `src/home.css`, `src/home.js` and the matching public `home.js`. Its identity combines purposeful photography with unmodified DoThis screenshots and the unchanged approved logo. It supersedes the former homepage composition and its decorative-picture prohibition under the complete-reset request and delegated director selection. The director chose Between Games (A); no explicit user A/B vote is claimed. Other website surfaces and native app UI are outside this record. Page sequence, acquisition behavior and evidence limits live in the homepage surface brief.",
     "keyCharacteristics": [
-      "A solid green opening and dark phrase highlight.",
-      "Black content with two genuine screenshot feature panels.",
-      "Pill actions, concise pricing, three native FAQ disclosures, and a quiet footer."
+      "Monumental Barlow Condensed headlines with Work Sans explanations and controls.",
+      "Deep ink chapters alternate with cool chalk; emerald marks actions and selected states.",
+      "Licensed practice imagery, limited photographic overlap and readable genuine app evidence.",
+      "Normal document scrolling, native links and disclosures, and coordinated sport/product state."
     ],
     "rules": [
       {
-        "section": "colors",
-        "body": "Use the solid green field for the opening, then dark surfaces for product evidence and supporting content.",
-        "name": "The Green Opening Rule"
+        "name": "The Evidence Color Rule",
+        "body": "Do not repaint screenshots or the approved logo to match website colors.",
+        "section": "colors"
       },
       {
-        "section": "typography",
-        "body": "Use Work Sans throughout; express hierarchy through size, weight, and spacing.",
-        "name": "The Plain Type Rule"
+        "name": "The Two Voices Rule",
+        "body": "Use Barlow for the display hierarchy and Work Sans for explanation and interaction; keep technical and purchase terms readable in the body voice.",
+        "section": "typography"
       },
       {
-        "section": "elevation",
-        "body": "Separate content with solid color, space, and fine rules.",
-        "name": "The Flat Surface Rule"
+        "name": "The Limited Depth Rule",
+        "body": "Reserve the overlap and soft shadow for photographic material; keep product and reading surfaces quiet.",
+        "section": "elevation"
       }
     ],
-    "overview": "DoThis pairs a centered green opening with near-black content and genuine app evidence. Heavy Work Sans, short explanations, and pill actions give the page a direct, approachable character.\n\nThis records index.html, src/home.css, home.js, and the reviewed reference captures. The user-selected MyFitnessPal reference and docs/design/reference/DIRECTION.md supersede the rejected sparse layout. MyFitnessPal's wide desktop uses a left-aligned pitch beside photography; DoThis intentionally centers its desktop opening because the user prohibited decorative pictures. There is no random seed or approved visual comp. The finish review records a ship disposition. Other site destinations are outside this homepage record.",
+    "dos": [
+      "Do preserve the approved logo and the original pixels and proportions of genuine app evidence.",
+      "Do identify stock practice subjects as illustrative and label product example accounts.",
+      "Do keep explicit iPhone acquisition actions and their Preview disclosures readable together.",
+      "Do preserve visible focus, keyboard tab operation, native anchors and useful non-JavaScript content.",
+      "Do retain athlete agency and follow PRODUCT.md for product, Preview and subscription claims."
+    ],
     "donts": [
-      "Don't add decorative pictures, generated imagery, 3D assets, or ornamental motion.",
-      "Don't copy the reference's branding, photography, claims, or testimonials.",
-      "Don't restore the rejected sparse layout or treat this adaptation as a pixel-identical desktop copy."
+      "Don't fabricate app UI, endorsements, measured conversion results, awards or performance guarantees.",
+      "Don't convert stock gym footage into an implied depiction of a sport it does not show.",
+      "Don't add autoplay, scroll hijacking, delayed entry reveals or motion-dependent content.",
+      "Don't extend this homepage's composition into unrelated surfaces without reviewing their authority."
     ]
   }
 }

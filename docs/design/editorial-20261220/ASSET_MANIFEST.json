@@ -1,0 +1,788 @@
+{
+  "schemaVersion": 2,
+  "scope": "Actual active production homepage assets for director-selected Between Games implementation. Prototype-only inventory superseded.",
+  "recordedAt": "2026-12-20",
+  "selectionAuthority": "Director-selected under the owner’s complete-redesign and publication delegation; no explicit A/B vote.",
+  "uiIntegrity": "Existing genuine product screenshots and approved logo/icon bytes remain unchanged. No fabricated or repainted UI, generated people or new campaign rasters.",
+  "claimBoundary": "Licensed footage is illustrative; stock subjects are not customers or endorsers. Screenshot data belongs to labeled example accounts.",
+  "assets": [
+    {
+      "id": "next-general-athlete-week",
+      "path": "assets/next-game/general-athlete-week.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/general-athlete/iphone-6.9-1320x2868/athlete-week.png",
+      "kind": "native_app_screenshot",
+      "sport": "general (volleyball example)",
+      "feature": "athlete-week",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "6317e3c7dd37833a5d8b79ae7c911fc41ebcd4af194f0302681b5d15c98c34ed",
+      "role": "Sport-aware week evidence and selectable product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-general-workout",
+      "path": "assets/next-game/general-workout.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/general-athlete/iphone-6.9-1320x2868/workout.png",
+      "kind": "native_app_screenshot",
+      "sport": "general (volleyball example)",
+      "feature": "workout",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "ecdfb9509cd4a0b35fb145b43885b31dfae0c751f8b86b818dc456bc4fa51e7b",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-general-fuel",
+      "path": "assets/next-game/general-fuel.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/general-athlete/iphone-6.9-1320x2868/fuel.png",
+      "kind": "native_app_screenshot",
+      "sport": "general (volleyball example)",
+      "feature": "fuel",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "3885e8641f3b5a67e4bdd41e1b72fddb6d17eb38398e7f3d8ad732da5c67db41",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-general-progress",
+      "path": "assets/next-game/general-progress.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/general-athlete/iphone-6.9-1320x2868/progress.png",
+      "kind": "native_app_screenshot",
+      "sport": "general (volleyball example)",
+      "feature": "progress",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "dd3f614c8303482286009f94c329372ac806bbce082dd195c434a9ae3b763438",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-soccer-athlete-week",
+      "path": "assets/next-game/soccer-athlete-week.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/soccer/iphone-6.9-1320x2868/athlete-week.png",
+      "kind": "native_app_screenshot",
+      "sport": "soccer",
+      "feature": "athlete-week",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "68c1266bfd44b0aa1582f93beb15eb9335c6ea82b099e59c532cfb378c820255",
+      "role": "Sport-aware week evidence and selectable product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-soccer-workout",
+      "path": "assets/next-game/soccer-workout.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/soccer/iphone-6.9-1320x2868/workout.png",
+      "kind": "native_app_screenshot",
+      "sport": "soccer",
+      "feature": "workout",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "b050672acd9b76e227e2ee3079a7d49585802174b530a917732b6292b26369de",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-soccer-fuel",
+      "path": "assets/next-game/soccer-fuel.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/soccer/iphone-6.9-1320x2868/fuel.png",
+      "kind": "native_app_screenshot",
+      "sport": "soccer",
+      "feature": "fuel",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "bf8ec1912e353ae98a2af44b6a125edf62ad8d8a88356baee3b1e627fe08d318",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-soccer-progress",
+      "path": "assets/next-game/soccer-progress.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/soccer/iphone-6.9-1320x2868/progress.png",
+      "kind": "native_app_screenshot",
+      "sport": "soccer",
+      "feature": "progress",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "942a854987839818d2483c6c31eb7219aea02e3d0bd64d7599a659ea3190f910",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-basketball-athlete-week",
+      "path": "assets/next-game/basketball-athlete-week.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/basketball/iphone-6.9-1320x2868/athlete-week.png",
+      "kind": "native_app_screenshot",
+      "sport": "basketball",
+      "feature": "athlete-week",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "971bfe22474775a188287cdca0f1925ef463684d60df3956bbde1d6d593bad16",
+      "role": "Sport-aware week evidence and selectable product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-basketball-workout",
+      "path": "assets/next-game/basketball-workout.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/basketball/iphone-6.9-1320x2868/workout.png",
+      "kind": "native_app_screenshot",
+      "sport": "basketball",
+      "feature": "workout",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "dcaede3c1eb7167351c1ac9103098d28a808069fdadbf5a40f83bf0bfac22c10",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-basketball-fuel",
+      "path": "assets/next-game/basketball-fuel.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/basketball/iphone-6.9-1320x2868/fuel.png",
+      "kind": "native_app_screenshot",
+      "sport": "basketball",
+      "feature": "fuel",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "2c2ca571a11cfca9a5d641892d639d7972acda3fdf032aa4bed7641542a5b6df",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-basketball-progress",
+      "path": "assets/next-game/basketball-progress.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/basketball/iphone-6.9-1320x2868/progress.png",
+      "kind": "native_app_screenshot",
+      "sport": "basketball",
+      "feature": "progress",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "8169097eeb578c0748d67b60b7d32b4230f7b80ebc8891b0478cee1917073413",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-pickleball-athlete-week",
+      "path": "assets/next-game/pickleball-athlete-week.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/pickleball/iphone-6.9-1320x2868/athlete-week.png",
+      "kind": "native_app_screenshot",
+      "sport": "pickleball",
+      "feature": "athlete-week",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "d96acd28e62d2db9e356249a0bf583f0f1aa6c5e91a0d8ca8dc54781328166d8",
+      "role": "Sport-aware week evidence and selectable product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-pickleball-workout",
+      "path": "assets/next-game/pickleball-workout.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/pickleball/iphone-6.9-1320x2868/workout.png",
+      "kind": "native_app_screenshot",
+      "sport": "pickleball",
+      "feature": "workout",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "29c4cbbd1be5aef5a1eba75a0f9920ed592a99dd5b0cbe2f288e7fb9b6af2d1e",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-pickleball-fuel",
+      "path": "assets/next-game/pickleball-fuel.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/pickleball/iphone-6.9-1320x2868/fuel.png",
+      "kind": "native_app_screenshot",
+      "sport": "pickleball",
+      "feature": "fuel",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "13863d228ae5ed13b33d66548db7ed10d8370db944ee5eab6e51f023e894d9ce",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-pickleball-progress",
+      "path": "assets/next-game/pickleball-progress.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/pickleball/iphone-6.9-1320x2868/progress.png",
+      "kind": "native_app_screenshot",
+      "sport": "pickleball",
+      "feature": "progress",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "438c73b88b0a06a3d8c81c8bddda8c8e35181b1e960ad2a610c791016b671450",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-tennis-athlete-week",
+      "path": "assets/next-game/tennis-athlete-week.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/tennis/iphone-6.9-1320x2868/athlete-week.png",
+      "kind": "native_app_screenshot",
+      "sport": "tennis",
+      "feature": "athlete-week",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "9d198beb68bf546afde86f97d36666313642b7837208d8ac28c2680ada0edbe0",
+      "role": "Sport-aware week evidence and selectable product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-tennis-workout",
+      "path": "assets/next-game/tennis-workout.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/tennis/iphone-6.9-1320x2868/workout.png",
+      "kind": "native_app_screenshot",
+      "sport": "tennis",
+      "feature": "workout",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "3ee10706b7fb86ec627f081c964b693822075ab4308b82a449c7f22c86c42b60",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-tennis-fuel",
+      "path": "assets/next-game/tennis-fuel.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/tennis/iphone-6.9-1320x2868/fuel.png",
+      "kind": "native_app_screenshot",
+      "sport": "tennis",
+      "feature": "fuel",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "c4e8fd04e48a5f81df6e4e4f9004abeb6f1550c9283e5ae9d3ae7850976a1676",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-tennis-progress",
+      "path": "assets/next-game/tennis-progress.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/tennis/iphone-6.9-1320x2868/progress.png",
+      "kind": "native_app_screenshot",
+      "sport": "tennis",
+      "feature": "progress",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "2ed39f995b808705ce5169b2d74e0246c0643c282768e8caeb04bc3bedf094d8",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-volleyball-athlete-week",
+      "path": "assets/next-game/volleyball-athlete-week.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/volleyball/iphone-6.9-1320x2868/athlete-week.png",
+      "kind": "native_app_screenshot",
+      "sport": "volleyball",
+      "feature": "athlete-week",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "d0951b27abd4d64f71f3af0eb83f1352959149fa6de02ef6a161f4fefedc473c",
+      "role": "Sport-aware week evidence and selectable product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-volleyball-workout",
+      "path": "assets/next-game/volleyball-workout.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/volleyball/iphone-6.9-1320x2868/workout.png",
+      "kind": "native_app_screenshot",
+      "sport": "volleyball",
+      "feature": "workout",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "011cd6a05f9148c857fd56585dddd016ff8f3af8f1b5ea711cc70fa13e749dd0",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-volleyball-fuel",
+      "path": "assets/next-game/volleyball-fuel.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/volleyball/iphone-6.9-1320x2868/fuel.png",
+      "kind": "native_app_screenshot",
+      "sport": "volleyball",
+      "feature": "fuel",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "62683b5d6620c5588395a0178f569b3c908e289b464b5f5aa5586cbd879f6aaa",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "id": "next-volleyball-progress",
+      "path": "assets/next-game/volleyball-progress.webp",
+      "source": "../DoThis/appstore/cpp-system/raw-simulator/volleyball/iphone-6.9-1320x2868/progress.png",
+      "kind": "native_app_screenshot",
+      "sport": "volleyball",
+      "feature": "progress",
+      "dimensions": {
+        "width": 660,
+        "height": 1434
+      },
+      "treatment": "Full unmodified screenshot resized and encoded as WebP.",
+      "approval": "Real simulator UI from fictional staging account. Source privacy audit passed.",
+      "sha256": "e8b3077262ff4f840efff0b3b795b8ea8cd80ff7fa134250231e0be231396939",
+      "role": "Selectable genuine product view",
+      "productionActive": true,
+      "originEvidence": "docs/design/next-game/asset-manifest.json",
+      "pixelIntegrity": "Original screenshot asset bytes retained; only proportional CSS resizing on the website."
+    },
+    {
+      "source": "User supplied September 18, 2026",
+      "sourcePath": "docs/design/you-can-too/sources/coach-original.png",
+      "path": "assets/you-can-too/coach-conversation.webp",
+      "kind": "native_app_screenshot",
+      "feature": "coach",
+      "sport": "shared, no sport is specified in the visible conversation",
+      "dimensions": {
+        "width": 1290,
+        "height": 2796
+      },
+      "treatment": "Lossless WebP encoding. No cropping, repainting, resizing, or content edits.",
+      "pixelEquality": true,
+      "sha256": "7e6555e14cc1c1fb92c6ebb12d518efd3ef3299c0d320d3d77976a5d82a793f9",
+      "approval": "User selected this as the new Coach screenshot.",
+      "role": "Shared genuine Coach example for every selected sport",
+      "originEvidence": "docs/design/you-can-too/coach-provenance.json",
+      "productionActive": true
+    },
+    {
+      "sourceUrl": "https://mixkit.co/free-stock-video/man-playing-tennis-877/",
+      "license": "Mixkit Stock Video Free License",
+      "licenseUrl": "https://mixkit.co/license/modal/videoFree/",
+      "licenseReview": {
+        "date": "2026-12-20",
+        "method": "Parent reviewed the exact primary item page and Free License modal; item page states commercial or personal use.",
+        "reviewer": "Parent agent",
+        "itemPage": "https://mixkit.co/free-stock-video/man-playing-tennis-877/",
+        "licenseModal": "https://mixkit.co/license/modal/videoFree/",
+        "boundary": "Recorded source evidence, not a legal guarantee or proof of endorsement."
+      },
+      "sport": "tennis",
+      "originEvidence": "docs/design/beyond-the-court/asset-manifest.json",
+      "productionActive": true,
+      "path": "assets/beyond-court/tennis-poster.jpg",
+      "kind": "Human-shot stock-film still",
+      "role": "Sport-matched hero poster",
+      "treatment": "Existing film-frame derivative; source raster bytes unchanged. A controlled CSS cover crop preserves the image aspect ratio.",
+      "sha256": "12e950be310d414ba11c3562fc8e3f8f8cf4583c66a8e1288661c7b5a3af0d52",
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "sourceUrl": "https://mixkit.co/free-stock-video/man-playing-tennis-877/",
+      "license": "Mixkit Stock Video Free License",
+      "licenseUrl": "https://mixkit.co/license/modal/videoFree/",
+      "licenseReview": {
+        "date": "2026-12-20",
+        "method": "Parent reviewed the exact primary item page and Free License modal; item page states commercial or personal use.",
+        "reviewer": "Parent agent",
+        "itemPage": "https://mixkit.co/free-stock-video/man-playing-tennis-877/",
+        "licenseModal": "https://mixkit.co/license/modal/videoFree/",
+        "boundary": "Recorded source evidence, not a legal guarantee or proof of endorsement."
+      },
+      "sport": "tennis",
+      "originEvidence": "docs/design/beyond-the-court/asset-manifest.json",
+      "productionActive": true,
+      "path": "assets/beyond-court/tennis.mp4",
+      "kind": "Human-shot stock film",
+      "role": "Explicit user-initiated hero practice playback",
+      "treatment": "Source seconds 2–10, muted, 1280px wide H.264 faststart, CRF25; poster at source second 3",
+      "sha256": "922b370bacdc8fc8c44a73b6ef7b55d7b14d92418f4b25d17ba1ac54281a0a38"
+    },
+    {
+      "sourceUrl": "https://mixkit.co/free-stock-video/basketball-player-dribbling-ball-744/",
+      "license": "Mixkit Stock Video Free License",
+      "licenseUrl": "https://mixkit.co/license/modal/videoFree/",
+      "licenseReview": {
+        "date": "2026-12-20",
+        "method": "Parent reviewed the exact primary item page and Free License modal; item page states commercial or personal use.",
+        "reviewer": "Parent agent",
+        "itemPage": "https://mixkit.co/free-stock-video/basketball-player-dribbling-ball-744/",
+        "licenseModal": "https://mixkit.co/license/modal/videoFree/",
+        "boundary": "Recorded source evidence, not a legal guarantee or proof of endorsement."
+      },
+      "sport": "basketball",
+      "originEvidence": "docs/design/beyond-the-court/asset-manifest.json",
+      "productionActive": true,
+      "path": "assets/beyond-court/basketball-poster.jpg",
+      "kind": "Human-shot stock-film still",
+      "role": "Sport-matched hero poster",
+      "treatment": "Existing film-frame derivative; source raster bytes unchanged. A controlled CSS cover crop preserves the image aspect ratio.",
+      "sha256": "32807942a9f1a2ec65a9fd6d5a236f894089ff76251f24e152ad93153e1a33da",
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "sourceUrl": "https://mixkit.co/free-stock-video/basketball-player-dribbling-ball-744/",
+      "license": "Mixkit Stock Video Free License",
+      "licenseUrl": "https://mixkit.co/license/modal/videoFree/",
+      "licenseReview": {
+        "date": "2026-12-20",
+        "method": "Parent reviewed the exact primary item page and Free License modal; item page states commercial or personal use.",
+        "reviewer": "Parent agent",
+        "itemPage": "https://mixkit.co/free-stock-video/basketball-player-dribbling-ball-744/",
+        "licenseModal": "https://mixkit.co/license/modal/videoFree/",
+        "boundary": "Recorded source evidence, not a legal guarantee or proof of endorsement."
+      },
+      "sport": "basketball",
+      "originEvidence": "docs/design/beyond-the-court/asset-manifest.json",
+      "productionActive": true,
+      "path": "assets/beyond-court/basketball.mp4",
+      "kind": "Human-shot stock film",
+      "role": "Explicit user-initiated hero practice playback",
+      "treatment": "Source seconds 2–10, muted, 1280px wide H.264 faststart, CRF25; poster at source second 3",
+      "sha256": "b7eb673f975dbfc773914b90093aeb98eb35fc9cd850db12d20d1507ff1d93c6"
+    },
+    {
+      "sourceUrl": "https://mixkit.co/free-stock-video/football-player-moving-forward-2921/",
+      "license": "Mixkit Stock Video Free License",
+      "licenseUrl": "https://mixkit.co/license/modal/videoFree/",
+      "licenseReview": {
+        "date": "2026-12-20",
+        "method": "Parent reviewed the exact primary item page and Free License modal; item page states commercial or personal use.",
+        "reviewer": "Parent agent",
+        "itemPage": "https://mixkit.co/free-stock-video/football-player-moving-forward-2921/",
+        "licenseModal": "https://mixkit.co/license/modal/videoFree/",
+        "boundary": "Recorded source evidence, not a legal guarantee or proof of endorsement."
+      },
+      "sport": "soccer",
+      "originEvidence": "docs/design/beyond-the-court/asset-manifest.json",
+      "productionActive": true,
+      "path": "assets/beyond-court/soccer-poster.jpg",
+      "kind": "Human-shot stock-film still",
+      "role": "Sport-matched hero poster",
+      "treatment": "Existing film-frame derivative; source raster bytes unchanged. A controlled CSS cover crop preserves the image aspect ratio.",
+      "sha256": "f1dd5a23512072d43d857311704ff323263bd83d58317720869264b265ac74d9",
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "sourceUrl": "https://mixkit.co/free-stock-video/football-player-moving-forward-2921/",
+      "license": "Mixkit Stock Video Free License",
+      "licenseUrl": "https://mixkit.co/license/modal/videoFree/",
+      "licenseReview": {
+        "date": "2026-12-20",
+        "method": "Parent reviewed the exact primary item page and Free License modal; item page states commercial or personal use.",
+        "reviewer": "Parent agent",
+        "itemPage": "https://mixkit.co/free-stock-video/football-player-moving-forward-2921/",
+        "licenseModal": "https://mixkit.co/license/modal/videoFree/",
+        "boundary": "Recorded source evidence, not a legal guarantee or proof of endorsement."
+      },
+      "sport": "soccer",
+      "originEvidence": "docs/design/beyond-the-court/asset-manifest.json",
+      "productionActive": true,
+      "path": "assets/beyond-court/soccer.mp4",
+      "kind": "Human-shot stock film",
+      "role": "Explicit user-initiated hero practice playback",
+      "treatment": "Source seconds 2–10, muted, 1280px wide H.264 faststart, CRF25; poster at source second 3",
+      "sha256": "f9cb2f972959cc34c755842dcc088692e0c4e1b8c3c140808379e034ccd5296f"
+    },
+    {
+      "sourceUrl": "https://mixkit.co/free-stock-video/couple-exercising-with-dumbbells-in-the-gym-40238/",
+      "license": "Mixkit Stock Video Free License",
+      "licenseUrl": "https://mixkit.co/license/modal/videoFree/",
+      "licenseReview": {
+        "date": "2026-12-20",
+        "method": "Parent reviewed the exact primary item page and Free License modal; item page states commercial or personal use.",
+        "reviewer": "Parent agent",
+        "itemPage": "https://mixkit.co/free-stock-video/couple-exercising-with-dumbbells-in-the-gym-40238/",
+        "licenseModal": "https://mixkit.co/license/modal/videoFree/",
+        "boundary": "Recorded source evidence, not a legal guarantee or proof of endorsement."
+      },
+      "sport": "off-court strength training",
+      "originEvidence": "docs/design/beyond-the-court/asset-manifest.json",
+      "productionActive": true,
+      "path": "assets/beyond-court/gym-poster.jpg",
+      "kind": "Human-shot stock-film still",
+      "role": "Off-court training inset and Volleyball/Pickleball off-court poster",
+      "treatment": "Existing film-frame derivative; source raster bytes unchanged. A controlled CSS cover crop preserves the image aspect ratio.",
+      "sha256": "9dba4f52de37fc66f527cf580646ace49713130f223f997245fbd4b236217b7b",
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "sourceUrl": "https://mixkit.co/free-stock-video/couple-exercising-with-dumbbells-in-the-gym-40238/",
+      "license": "Mixkit Stock Video Free License",
+      "licenseUrl": "https://mixkit.co/license/modal/videoFree/",
+      "licenseReview": {
+        "date": "2026-12-20",
+        "method": "Parent reviewed the exact primary item page and Free License modal; item page states commercial or personal use.",
+        "reviewer": "Parent agent",
+        "itemPage": "https://mixkit.co/free-stock-video/couple-exercising-with-dumbbells-in-the-gym-40238/",
+        "licenseModal": "https://mixkit.co/license/modal/videoFree/",
+        "boundary": "Recorded source evidence, not a legal guarantee or proof of endorsement."
+      },
+      "sport": "off-court strength training",
+      "originEvidence": "docs/design/beyond-the-court/asset-manifest.json",
+      "productionActive": true,
+      "path": "assets/beyond-court/gym.mp4",
+      "kind": "Human-shot stock film",
+      "role": "Explicit user-initiated hero practice playback",
+      "treatment": "Source seconds 2–10, muted, 1280px wide H.264 faststart, CRF25; poster at source second 3",
+      "sha256": "09a2f751fcd3dd10b263a2649408803ad6f95175672e6b0d9a94c2e40e2ebe16"
+    },
+    {
+      "path": "assets/icons/icon-96.png",
+      "kind": "Approved brand icon derivative",
+      "source": "Existing approved DoThis icon, retained from the published website",
+      "sha256": "9add829e403ef7360a4721c31f18f248f095c9c0715e6eded657a0adb9f83459",
+      "productionActive": true,
+      "treatment": "Existing file bytes retained.",
+      "dimensions": {
+        "width": 96,
+        "height": 96
+      }
+    },
+    {
+      "path": "assets/dothis-logo.png",
+      "kind": "Approved brand logo",
+      "source": "Existing approved DoThis identity; Organization metadata logo",
+      "sha256": "e8da279488ed35e213581aad682911c42381a7babfd458155db1adf860b75a12",
+      "productionActive": true,
+      "treatment": "Existing file bytes retained.",
+      "dimensions": {
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    {
+      "path": "apple-touch-icon.png",
+      "kind": "Approved brand icon derivative",
+      "source": "Existing published Apple touch icon; retained unchanged",
+      "sha256": "5993a133a06c12cfb4015a100cacbc74b9632c07588c2fd649c5278b28b1c6ff",
+      "productionActive": true,
+      "treatment": "Existing file bytes retained.",
+      "dimensions": {
+        "width": 180,
+        "height": 180
+      }
+    },
+    {
+      "path": "favicon.ico",
+      "kind": "Approved brand icon derivative",
+      "source": "Existing published favicon; retained unchanged",
+      "sha256": "fa76bb0461572867ba5e3e1e43dcf7031e374bfbd4e16d30b3381bee5e4c95d5",
+      "productionActive": true,
+      "treatment": "Existing file bytes retained."
+    },
+    {
+      "path": "assets/you-can-too/share.jpg",
+      "kind": "Existing browser-rendered social artwork",
+      "source": "docs/design/you-can-too/asset-manifest.json; prior embedded JPEG origin statement",
+      "sha256": "4f1f37e03e80a0675d4df14efc00afe5d4f52ce8de22864d1ff3982395f848aa",
+      "productionActive": true,
+      "treatment": "Existing file bytes retained.",
+      "dimensions": {
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "path": "assets/fonts/barlow-condensed-extrabold.ttf",
+      "kind": "Display font",
+      "source": "Parent-provided Barlow Condensed ExtraBold; assets/fonts/LICENSE-Barlow-Condensed.txt",
+      "sha256": "724c9c25952d5f4a2d87185d9767aa006144c5f0d944dc05bf7d5d603551c260",
+      "productionActive": true,
+      "treatment": "Existing file bytes retained."
+    },
+    {
+      "path": "assets/fonts/work-sans-latin.woff2",
+      "kind": "Reading font",
+      "source": "Existing Work Sans; assets/fonts/LICENSE-Work-Sans.txt",
+      "sha256": "72cd8f67849cc714f3364eeeb378df9a49f4aff00e6a3640fad36c9c93a9b197",
+      "productionActive": true,
+      "treatment": "Existing file bytes retained."
+    }
+  ],
+  "activeRasterFiles": [
+    "assets/next-game/general-athlete-week.webp",
+    "assets/next-game/general-workout.webp",
+    "assets/next-game/general-fuel.webp",
+    "assets/next-game/general-progress.webp",
+    "assets/next-game/soccer-athlete-week.webp",
+    "assets/next-game/soccer-workout.webp",
+    "assets/next-game/soccer-fuel.webp",
+    "assets/next-game/soccer-progress.webp",
+    "assets/next-game/basketball-athlete-week.webp",
+    "assets/next-game/basketball-workout.webp",
+    "assets/next-game/basketball-fuel.webp",
+    "assets/next-game/basketball-progress.webp",
+    "assets/next-game/pickleball-athlete-week.webp",
+    "assets/next-game/pickleball-workout.webp",
+    "assets/next-game/pickleball-fuel.webp",
+    "assets/next-game/pickleball-progress.webp",
+    "assets/next-game/tennis-athlete-week.webp",
+    "assets/next-game/tennis-workout.webp",
+    "assets/next-game/tennis-fuel.webp",
+    "assets/next-game/tennis-progress.webp",
+    "assets/next-game/volleyball-athlete-week.webp",
+    "assets/next-game/volleyball-workout.webp",
+    "assets/next-game/volleyball-fuel.webp",
+    "assets/next-game/volleyball-progress.webp",
+    "assets/you-can-too/coach-conversation.webp",
+    "assets/beyond-court/tennis-poster.jpg",
+    "assets/beyond-court/basketball-poster.jpg",
+    "assets/beyond-court/soccer-poster.jpg",
+    "assets/beyond-court/gym-poster.jpg",
+    "assets/icons/icon-96.png",
+    "assets/dothis-logo.png",
+    "apple-touch-icon.png",
+    "assets/you-can-too/share.jpg"
+  ],
+  "integrityVerification": {
+    "allOriginalAssetHashesPreserved": true,
+    "sourceAssetsCompared": 40,
+    "sidecarsAddedOrExtended": [
+      "assets/dothis-logo.png.json",
+      "apple-touch-icon.png.json"
+    ]
+  },
+  "contactSheets": [
+    "docs/design/editorial-20261220/ACTIVE_PRODUCT_SCREENS.webp",
+    "docs/design/editorial-20261220/ACTIVE_MEDIA_OVERVIEW.webp"
+  ]
+}

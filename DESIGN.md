@@ -1,133 +1,174 @@
 ---
-name: DoThis — Reference-led black and green
-description: The built homepage system, grounded in the user's MyFitnessPal reference.
+name: DoThis — Between Games
+description: An athlete-first training-film contact sheet with genuine product evidence.
 colors:
-  bg: "#090e0c"
-  panel: "#14221b"
-  text: "#f5f8f6"
-  muted: "#b0beb6"
-  green: "#18cf91"
-  ink: "#071b12"
-  line: "#30443a"
+  bg: "#0a100d"
+  ink: "#f4f7f2"
+  muted: "#b6c5bb"
+  rule: "#304238"
+  green: "#10b981"
+  on-green: "#072017"
+  chalk: "#edf1e8"
+  chalk-ink: "#152b20"
+  chalk-muted: "#4c6254"
 typography:
   display:
-    fontFamily: "Work Sans, sans-serif"
-    fontSize: "clamp(52px, 5.2vw, 74px)"
-    fontWeight: 700
-    lineHeight: 1.09
-    letterSpacing: "-0.04em"
+    fontFamily: "Barlow, sans-serif"
+    fontSize: "clamp(80px, 7vw, 96px)"
+    fontWeight: 800
+    lineHeight: 0.89
+    letterSpacing: "-0.025em"
   headline:
-    fontFamily: "Work Sans, sans-serif"
-    fontSize: "36px"
-    fontWeight: 650
-    lineHeight: 1.18
-    letterSpacing: "-0.03em"
+    fontFamily: "Barlow, sans-serif"
+    fontSize: "clamp(43px, 4.7vw, 64px)"
+    fontWeight: 800
+    lineHeight: 0.99
+    letterSpacing: "-0.025em"
+  title:
+    fontFamily: "Barlow, sans-serif"
+    fontSize: "32px"
+    fontWeight: 800
+    lineHeight: 1.1
+    letterSpacing: "-0.025em"
   body:
-    fontFamily: "Work Sans, sans-serif"
-    fontSize: "16px"
+    fontFamily: "Work, -apple-system, BlinkMacSystemFont, sans-serif"
+    fontSize: "17px"
     fontWeight: 400
-    lineHeight: 1.6
+    lineHeight: 1.65
+  action:
+    fontFamily: "Work, sans-serif"
+    fontSize: "15px"
+    fontWeight: 650
 rounded:
-  pill: "999px"
-  panel: "16px"
+  action: "4px"
+  navigation: "3px"
+  film-control: "2px"
+  screenshot: "23px"
 spacing:
-  small: "16px"
+  compact: "20px"
   standard: "24px"
-  large: "32px"
+  broad: "32px"
 components:
   button-primary:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.text}"
-    rounded: "{rounded.pill}"
-    padding: "14px 30px"
-  button-green:
     backgroundColor: "{colors.green}"
+    textColor: "{colors.on-green}"
+    rounded: "{rounded.action}"
+    padding: "14px 22px"
+  button-closing:
+    backgroundColor: "{colors.chalk}"
+    textColor: "{colors.chalk-ink}"
+    rounded: "{rounded.action}"
+    padding: "14px 22px"
+  nav-download:
+    rounded: "{rounded.navigation}"
+    padding: "9px 15px"
+  film-control:
+    backgroundColor: "{colors.bg}"
     textColor: "{colors.ink}"
-    rounded: "{rounded.pill}"
-    padding: "14px 30px"
-  feature-panel:
-    backgroundColor: "{colors.panel}"
-    rounded: "{rounded.panel}"
-    padding: "32px 32px 24px"
+    rounded: "{rounded.film-control}"
+    padding: "8px 13px"
 ---
 
 # Design System: DoThis
 
 ## Overview
 
-**Creative North Star: "Reference-led black and green"**
+**Creative North Star: "The Training-Film Contact Sheet"**
 
-DoThis pairs a centered green opening with near-black content and genuine app evidence. Heavy Work Sans, short explanations, and pill actions give the page a direct, approachable character.
+The Training-Film Contact Sheet brings the work between games into view through documentary practice imagery, compressed athletic lettering and calm, readable product evidence. Deep ink, cool chalk and emerald establish a confident editorial rhythm without inventing a performance story for the athlete.
 
-This records index.html, src/home.css, home.js, and the reviewed reference captures. The user-selected MyFitnessPal reference and docs/design/reference/DIRECTION.md supersede the rejected sparse layout. MyFitnessPal's wide desktop uses a left-aligned pitch beside photography; DoThis intentionally centers its desktop opening because the user prohibited decorative pictures. There is no random seed or approved visual comp. The finish review records a ship disposition. Other site destinations are outside this homepage record.
+This is the implemented December 20, 2026 homepage world, extracted from `index.html`, `src/home.css`, `src/home.js` and the matching public `home.js`. Its identity combines purposeful photography with unmodified DoThis screenshots and the unchanged approved logo. It supersedes the former homepage composition and its decorative-picture prohibition under the complete-reset request and delegated director selection. The director chose Between Games (A); no explicit user A/B vote is claimed. Other website surfaces and native app UI are outside this record. Page sequence, acquisition behavior and evidence limits live in the homepage surface brief.
 
 **Key Characteristics:**
 
-- A solid green opening and dark phrase highlight.
-- Black content with two genuine screenshot feature panels.
-- Pill actions, concise pricing, three native FAQ disclosures, and a quiet footer.
+- Monumental Barlow Condensed headlines with Work Sans explanations and controls.
+- Deep ink chapters alternate with cool chalk; emerald marks actions and selected states.
+- Licensed practice imagery, limited photographic overlap and readable genuine app evidence.
+- Normal document scrolling, native links and disclosures, and coordinated sport/product state.
 
 ## Colors
 
+The palette feels like a dark practice room opening onto a cool, legible field guide. Frontmatter values are the normative extracted primitives; CSS remains the implementation source.
+
 ### Primary
 
-Logo-family green fills the opening and pricing action, and marks interaction states on dark surfaces. Dark ink supplies opening text, the headline highlight, and the first action.
+- **Training Emerald** (`green`) carries primary acquisition actions, selected-control underlines, highlighted words, focus outlines and text selection. **Deep Action Ink** (`on-green`) keeps action text dark and readable.
 
 ### Neutral
 
-Near-black is the content ground; panel green separates product evidence. Off-white carries headings and emphasized text; muted green-neutral carries supporting copy. Quiet rules divide FAQ rows and the footer.
+- **Deep Practice Ink** (`bg`) grounds the document and film control. The source variable named `ink` is **Cool White**, used for text on this dark ground; it is not the background color.
+- **Sage Reading Gray** (`muted`) softens supporting explanations without hiding them. **Court Rule** (`rule`) separates chapters and controls.
+- **Cool Chalk** (`chalk`) supports the Athlete Week and ordered-start chapters. **Chalk Reading Ink** (`chalk-ink`) supplies their dark text and closing action text; **Chalk Sage** (`chalk-muted`) carries supporting copy and evidence captions.
 
-**The Green Opening Rule.** Use the solid green field for the opening, then dark surfaces for product evidence and supporting content.
+Photographic mounts, the product-stage fill and closing green field use local CSS colors rather than additional global accent families. Screenshot-internal colors are product evidence, not website tokens. There is one authored dark presentation with explicit light chapters; no theme switch or automatic light-theme variant exists.
+
+**The Evidence Color Rule.** Do not repaint screenshots or the approved logo to match website colors.
 
 ## Typography
 
-Work Sans is self-hosted with `font-display: swap` and a sans-serif fallback. The frontmatter records the main hierarchy. Feature titles use (25px), weight (600), and line height (1.25). At the mobile breakpoint, display type becomes (47px), section headings (30px), and feature titles (23px). Introductory copy changes from (18px) to (16px).
+**Display Font:** Barlow Condensed ExtraBold, registered locally as `Barlow`, with sans-serif fallback. **Body Font:** Work Sans, registered locally as `Work`, with system sans-serif fallbacks. Both are self-hosted with `font-display: swap`. Their license files are `assets/fonts/LICENSE-Barlow-Condensed.txt` and `assets/fonts/LICENSE-Work-Sans.txt`.
 
-**The Plain Type Rule.** Use Work Sans throughout; express hierarchy through size, weight, and spacing.
+**Character:** Condensed, heavy display type makes the athletic statement; open Work Sans carries the explanation, action and transactional detail. There is no distinct mono face or decorative label type.
+
+### Hierarchy
+
+The frontmatter records desktop display, section heading, base title, body and action styles. The opening lead uses (20px / 1.5); explanatory text is generally (16–17px / 1.8). The selectable product title uses (50px / 1.03), while FAQ heading uses (50px). Evidence captions use (12px / 1.6), distinct from product copy. At the mobile breakpoint, the hero uses (86px / 0.88), the product title (42px), most section headings (49–50px), primary actions (14px) and evidence captions (11px). The closing has its own (55–82px) desktop range and (61px) mobile size. These are local role overrides, not an invented uniform scale.
+
+**The Two Voices Rule.** Use Barlow for the display hierarchy and Work Sans for explanation and interaction; keep technical and purchase terms readable in the body voice.
 
 ## Layout
 
-The centered wrapper caps at (1120px), with (32px) side gutters. Gutters become (24px) at (850px) and below, then (20px) at (600px) and below. The opening centers the proposition, explanation, action, and adjacent Preview disclosure.
+The wrapper caps at (1320px) with (40px) minimum side gutters. At (1050px) and below, gutters become (24px); at (720px) and below, they become (20px). Desktop splits the hero into (0.82fr / 1.18fr) columns with a (64px) gap. Other editorial chapters use balanced or deliberately unequal pairs with generous gaps. Rules and space organize content rather than repeated card grids.
 
-Two equal feature columns use a (24px) gap; they stack with a (20px) gap on mobile. Screens remain proportional, capped at (264px) wide on desktop and (260px) on mobile. Pricing and questions use separate two-column layouts that also stack on mobile. Sections use (56px–64px) vertical padding on desktop and (40px) on mobile. Footer links wrap; footer groups stack as space narrows.
+At the middle breakpoint the sport prompt and controls stack while chapters retain their columns. At the mobile breakpoint the hero and chapter grids become a single reading sequence, the logo and install link remain in the header, and the three section-navigation links hide. The opening copy, install action and complete Preview disclosure precede the practice image. Selectors and tabs wrap; the product stage extends to the mobile viewport edges through the wrapper gutters. Footer groups and resource links wrap or stack.
+
+Real app evidence is proportional and normally capped at (330px), reducing to (300px) on mobile. Each screenshot links directly to its full-size original through a normal same-tab anchor. Do not add a modal or new-tab behavior to describe the present implementation. Native document anchors and ordinary scrolling remain the navigation model; smooth scrolling is disabled for reduced motion.
 
 ## Elevation & Depth
 
-The website has no shadows or gradients. Solid fields, tonal panels, and fine rules provide structure. Screenshots retain their original internal appearance. There is no animated sequence; the button's immediate pressed offset is disabled for reduced motion.
+The page is predominantly flat: tonal chapters, fine rules and breathing room convey structure. The photographic contact sheet rotates slightly, and its smaller training print overlaps the main frame with a soft shadow (`0 14px 30px #0004`). This is a limited photographic depth cue, not a general card-elevation system. The main print rotates (−2deg), or (−1.5deg) on mobile; the inset rotates (7deg). Reduced motion removes both rotations and transition/animation effects.
 
-**The Flat Surface Rule.** Separate content with solid color, space, and fine rules.
+**The Limited Depth Rule.** Reserve the overlap and soft shadow for photographic material; keep product and reading surfaces quiet.
 
 ## Shapes
 
-Actions are pills. Feature panels and screenshots share rounded corners. The highlighted headline phrase uses a smaller rounded rectangle. Action arrows are inline SVG; FAQ plus/minus marks are CSS strokes.
+Mostly square editorial fields meet slightly eased rectangular actions. Primary actions use the frontmatter action radius, navigation and film controls use smaller corners, and the website screenshot containers use the larger screenshot radius. Fine rules identify boundaries and selected controls. Icons are small inline SVG strokes; the FAQ plus rotates when its native disclosure opens. The unchanged app icon retains its own shape and is not a website component to redraw.
 
 ## Components
 
-### Actions and navigation
+### Acquisition actions and navigation
 
-The opening action uses dark ink; pricing reverses to green. Both use (56px) minimum height, becoming (54px) on mobile. Hover changes the fill immediately; active presses move (1px). Links and summaries receive a (3px) focus outline with a (5px) offset, dark in the opening and green elsewhere. Preview disclosure stays beneath the opening action. Header and footer navigation use real links with (44px) minimum targets. Both acquisition actions retain general and sport-specific routing.
+Emerald actions carry dark text with an inline directional SVG, a (58px) desktop minimum height and (55px) mobile minimum. Hover uses a lighter green (`#50d6ac`) and a (−2px) lift over (0.2s); reduced motion suppresses the lift and transitions. The closing variant uses chalk with dark text. Header acquisition is a quiet outlined link with a (44px) desktop minimum height and (42px) mobile minimum. Plain links use an underlined baseline and SVG arrow. Anchors, buttons and summaries share a (3px) emerald focus outline with (6px) offset; the keyboard skip link appears at the document top when focused.
 
-### Genuine product panels
+### Sport controls and feature tabs
 
-Two rounded panels pair short explanations with Athlete Week and Coach screens. Screens remain uncropped and link to full-size originals with accessible new-tab labels. Athlete Week is explicitly identified as an example volleyball account. Screenshot-internal colors and controls are not website primitives.
+Sport buttons form a native button group with `aria-pressed`; selected state changes text and adds an emerald bottom rule. Feature tabs use `role="tab"`, `aria-selected`, a roving tab stop and a labeled product panel. Left/Right arrows wrap through features, and Home/End select the first/last feature. Sport controls remain ordinary keyboard buttons; they do not pretend to be tabs. Full state, route and query semantics are recorded in the surface brief.
 
-### Native disclosures
+### Real product evidence
 
-Pricing terms and three FAQ entries use native `details` and `summary`, with useful content available without JavaScript. FAQ rows use a bottom rule and green plus/minus indicator; hover uses green and keyboard focus remains visible. Pricing retains its native disclosure marker.
+Athlete Week and the selectable product panel combine short context with unmodified, substantial screenshots and visible example-account captions. The six sport states support five feature views; Coach uses the common supplied example conversation. General uses a volleyball example account. Selection changes the corresponding account evidence, copy, accessible names, scene caption and acquisition routes together. Screenshot UI controls are evidence, not operable website controls.
+
+### Practice contact sheet
+
+The poster is useful before any JavaScript or media download. Film is muted, inline, looping and explicitly opt-in; its source is assigned only after Play. The control exposes Play, Pause and Retry states. Sport changes clear the old film source; hidden or offscreen video pauses, and enabling reduced motion pauses playback. Reduced-motion visitors may still explicitly play the film; there is no automatic prohibition or autoplay. Failures preserve or restore the poster. Human-shot stock practice is illustrative, not customer footage, and scene captions must describe what is actually shown.
+
+### Ordered start and native questions
+
+The three onboarding numbers communicate genuine sequence rather than ornamental section numbering. FAQ rows use native `details` and `summary`, retain keyboard operation without JavaScript, and expose their content through normal document flow. There is no email capture, newsletter field, input library or lead-generation backend on this homepage.
 
 ## Do's and Don'ts
 
 ### Do:
 
-- Do preserve the logo, genuine app screens, meaningful captions, and full-size links.
-- Do keep the Preview disclosure adjacent to the opening action.
-- Do retain visible focus, native disclosures, and responsive reading order.
-- Do keep product and purchase claims consistent with PRODUCT.md.
+- **Do** preserve the approved logo and the original pixels and proportions of genuine app evidence.
+- **Do** identify stock practice subjects as illustrative and label product example accounts.
+- **Do** keep explicit iPhone acquisition actions and their Preview disclosures readable together.
+- **Do** preserve visible focus, keyboard tab operation, native anchors and useful non-JavaScript content.
+- **Do** retain athlete agency and follow PRODUCT.md for product, Preview and subscription claims.
 
 ### Don't:
 
-- Don't add decorative pictures, generated imagery, 3D assets, or ornamental motion.
-- Don't copy the reference's branding, photography, claims, or testimonials.
-- Don't restore the rejected sparse layout or treat this adaptation as a pixel-identical desktop copy.
-
-Not canonized: screenshot internals and isolated composition values are evidence and local layout, not reusable website tokens. The finish review identifies no material craft defect in the supplied build.
+- **Don't** fabricate app UI, endorsements, measured conversion results, awards or performance guarantees.
+- **Don't** convert stock gym footage into an implied depiction of a sport it does not show.
+- **Don't** add autoplay, scroll hijacking, delayed entry reveals or motion-dependent content.
+- **Don't** extend this homepage's composition into unrelated surfaces without reviewing their authority.
